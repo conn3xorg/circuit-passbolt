@@ -144,8 +144,8 @@ MariaDB's `mariadb_version` can move within 10.11 the same way. Moving to a newe
 | `environment` | map(string) | `{}` | More of Passbolt's environment variables, such as the `EMAIL_TRANSPORT_DEFAULT_*` ones. Ephemeral and sensitive: they go into a root-only env file and never the plan or state. `DATASOURCES_*` and the variables the circuit sets itself aren't allowed. |
 | `passbolt_version` | string | `"5.17.0-1-ce-non-root"` | Tag of `docker.io/passbolt/passbolt`. Only `ce-non-root` tags fit. Change `image_digest` with it. |
 | `image_digest` | string | `"sha256:ef8f2cb5..."` | Digest of the Passbolt image for `passbolt_version`. Find it on [Docker Hub](https://hub.docker.com/r/passbolt/passbolt/tags). |
-| `mariadb_version` | string | `"10.11.19"` | Tag of `docker.io/library/mariadb`. Change `mariadb_digest` with it. |
-| `mariadb_digest` | string | `"sha256:d769e379..."` | Digest of the MariaDB image for `mariadb_version`. |
+| `mariadb_version` | string | `"10.11.20"` | Tag of `docker.io/library/mariadb`. Change `mariadb_digest` with it. |
+| `mariadb_digest` | string | `"sha256:c337adf7..."` | Digest of the MariaDB image for `mariadb_version`. |
 
 ## Outputs
 
