@@ -12,7 +12,7 @@ Passbolt and its MariaDB database run from their official images under Podman as
 
 ```hcl
 module "passbolt" {
-  source = "github.com/conn3xorg/circuit-passbolt?ref=v0.1.0"
+  source = "github.com/conn3xorg/circuit-passbolt?ref=v0.1.1"
 
   hosts                = { vault = "192.168.1.50" }
   ssh_private_key_file = "~/.ssh/id_ed25519"
