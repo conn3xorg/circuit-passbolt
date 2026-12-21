@@ -101,19 +101,19 @@ variable "image_digest" {
 
 variable "mariadb_version" {
   type        = string
-  default     = "10.11.19"
+  default     = "10.11.20"
   nullable    = false
-  description = "Tag of the docker.io/library/mariadb image for Passbolt's database, such as \"10.11.19\". 10.11 is the series Passbolt's own Compose file uses. Change mariadb_digest with it."
+  description = "Tag of the docker.io/library/mariadb image for Passbolt's database, such as \"10.11.20\". 10.11 is the series Passbolt's own Compose file uses. Change mariadb_digest with it."
 
   validation {
     condition     = can(regex("^[0-9][A-Za-z0-9_.-]*$", var.mariadb_version))
-    error_message = "mariadb_version must be an image tag, such as \"10.11.19\"."
+    error_message = "mariadb_version must be an image tag, such as \"10.11.20\"."
   }
 }
 
 variable "mariadb_digest" {
   type        = string
-  default     = "sha256:d769e37960821dfdcf096954f6e7ac89f747e116c1bba98e48edd265dfc7deae"
+  default     = "sha256:c337adf7a93246ddfda55015e45c8c7a0c7cb04674e4fcde7f8c471dd4f1cf71"
   nullable    = false
   description = "Digest of docker.io/library/mariadb for mariadb_version."
 

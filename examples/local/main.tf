@@ -15,6 +15,16 @@ variable "image_digest" {
   default = null
 }
 
+variable "mariadb_version" {
+  type    = string
+  default = null
+}
+
+variable "mariadb_digest" {
+  type    = string
+  default = null
+}
+
 module "passbolt" {
   source = "../.."
 
@@ -30,6 +40,8 @@ module "passbolt" {
 
   passbolt_version = var.passbolt_version
   image_digest     = var.image_digest
+  mariadb_version  = var.mariadb_version
+  mariadb_digest   = var.mariadb_digest
 }
 
 output "url" {
